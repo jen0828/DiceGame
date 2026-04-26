@@ -1,3 +1,5 @@
+⚠️ This project is archived and no longer maintained.
+
 # DiceGame
 
 'Roll the dice' game app built with React.
